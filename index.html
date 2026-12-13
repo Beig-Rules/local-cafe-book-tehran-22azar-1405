@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>کافه کتاب نشاط | تهران</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vazirmatn@33.0.3/Vazirmatn-font-face.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="container">
+      <div class="logo">کافه کتاب نشاط</div>
+      <ul class="nav-links"><li><a href="#menu">منو</a></li><li><a href="#location">آدرس</a></li></ul>
+      <button class="theme-toggle" id="themeToggle">حالت تاریک</button>
+    </nav>
+  </header>
+  <section class="hero">
+    <div class="container">
+      <h1>قهوه و کتاب در قلب تهران</h1>
+      <p>فضای آرام برای مطالعه، گفتگو و لذت بردن از قهوه تخصصی.</p>
+      <a href="#location" class="btn">مسیریابی</a>
+    </div>
+  </section>
+  <section class="section" id="menu">
+    <div class="container">
+      <h2>منوی محبوب</h2>
+      <div class="grid">
+        <div class="card"><h3>اسپرسو</h3><p>قهوه تک خاص</p></div>
+        <div class="card"><h3>چای هرب</h3><p>انواع چای فارسی</p></div>
+        <div class="card"><h3>کیک خانگی</h3><p>هر روز تازه</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="location">
+    <div class="container" style="text-align:center;">
+      <h2>آدرس</h2>
+      <p>تهران، خیابان ولیعصر، پلاک ۱۲</p>
+      <a href="#" class="btn">مشاهده روی نقشه</a>
+    </div>
+  </section>
+  <footer><div class="container"><p>© ۱۴۰۵ کافه کتاب نشاط</p></div></footer>
+  <script>
+    const t=document.getElementById('themeToggle');const h=document.documentElement;const s=localStorage.getItem('theme')||'light';h.setAttribute('data-theme',s);t.textContent=s==='dark'?'حالت روشن':'حالت تاریک';t.onclick=()=>{const n=h.getAttribute('data-theme')==='dark'?'light':'dark';h.setAttribute('data-theme',n);localStorage.setItem('theme',n);t.textContent=n==='dark'?'حالت روشن':'حالت تاریک'};
+  </script>
+</body>
+</html>
